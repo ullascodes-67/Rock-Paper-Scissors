@@ -81,3 +81,43 @@
   border: 2px solid black;
   opacity: 0.5;
 }
+
+@media (max-width: 600px) {
+  .nav {
+    font-size: 1.5em;
+    height: 50px;
+  }
+
+  .content {
+    flex-wrap: wrap;
+    height: auto;
+    /* gap: 5px; */
+    margin-top: 5px;
+  }
+
+  .box {
+    width: 100px;
+    height: 100px;
+  }
+
+  .score {
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+    font-size: 0.8em;
+  }
+
+  .player {
+    margin-right: 0;
+  }
+
+  .result {
+    width: 90%;
+    font-size: 1.2em;
+    padding: 10px;
+  }
+
+  .cont {
+    margin: 30px 10px;
+  }
+}
