@@ -1,0 +1,83 @@
+* {
+  margin: 0px;
+
+  padding: 0px;
+}
+.nav {
+  height: 70px;
+  background-color: rgb(31, 31, 31);
+  color: white;
+  font-size: 2em;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.box {
+  height: 150px;
+  width: 150px;
+
+  margin: 10px;
+}
+.content {
+  height: 360px;
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+}
+.rock {
+  background-image: url("img/rock.png");
+  background-size: cover;
+  border: 1px solid black;
+  border-radius: 50%;
+}
+.paper {
+  background-image: url("img/paper.png");
+  background-size: cover;
+  border: 1px solid black;
+  border-radius: 50%;
+}
+.scissors {
+  background-image: url("img/sci.png");
+  background-size: cover;
+  border: 1px solid black;
+  border-radius: 50%;
+}
+
+.score {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.comp,
+.player {
+  display: inline-block;
+  text-align: center;
+}
+.player {
+  margin-right: 40px;
+}
+.result {
+  background-color: gray;
+  font-size: 1.7em;
+  display: flex;
+  color: white;
+  width: 360px;
+  height: 60px;
+  text-align: center;
+  border-radius: 10px;
+  justify-content: center;
+  align-items: center;
+}
+.cont {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 50px;
+}
+
+.box:hover {
+  border: 2px solid black;
+  opacity: 0.5;
+}
